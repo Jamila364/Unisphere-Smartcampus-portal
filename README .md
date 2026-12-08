@@ -1,10 +1,14 @@
 # UniSphere – Smart Campus Portal
 
-UniSphere is a front-end campus management portal that brings common academic activities into one place. It provides separate dashboards for **Administrators** and **Students**, with navigation and available actions based on the selected role.
+UniSphere is a front-end campus management portal that brings common academic activities into one place. It provides separate dashboards for Administrators and Students, with navigation and available actions based on the selected role.
+
+## Purpose
+
+UniSphere demonstrates how a role-based campus portal can organize course information, schedules, announcements, student tasks, assignments and quizzes through a simple, responsive web interface.
 
 ## Project Overview
 
-The project is built with **HTML, CSS and vanilla JavaScript**. It runs in the browser and uses the browser's **Local Storage** to save demo users, courses, tasks, announcements, assignments, quizzes and results. It is a front-end prototype; it does not use a server-side database or production authentication system.
+The project is built with HTML, CSS and JavaScript. It runs in the browser and uses the browser's Local Storage to save demo users, courses, tasks, announcements, assignments, quizzes and results. It is a front-end prototype; it does not use a server-side database or production authentication system.
 
 ## Main Features
 
@@ -46,43 +50,15 @@ Students can:
 ## Technologies Used
 - **HTML5** – page structure and forms
 - **CSS3** – styling, responsive layout and themes
-- **JavaScript (Vanilla JS)** – navigation, validation, dashboard rendering and application logic
+- **JavaScript** – navigation, validation, dashboard rendering and application logic
 - **Browser Local Storage** – saving prototype data between page reloads
 - **Google Fonts** – DM Sans and Manrope typography
 
-## Project Structure
-
-```text
-smart-campus-portal/
-├── index.html          # Login and role-selection page
-├── admin.html          # Administrator dashboard entry page
-├── student.html        # Student dashboard entry page
-├── css/
-│   └── style.css       # Application styles and responsive design
-├── js/
-│   ├── login.js        # Login validation and role-based redirect
-│   └── app.js          # Dashboard, features and Local Storage logic
-└── README.md           # Project documentation
-```
-
-## How to Run the Project
-
-1. Download and extract the project ZIP file.
-2. Open the `smart-campus-portal` folder in **Visual Studio Code**.
-3. Open `index.html` in a browser. You can also run it with the VS Code **Live Server** extension.
-4. Select Student or Administrator on the login page.
-5. Enter any valid email address and a password containing at least four characters, then click **Continue to portal**.
-6. Use the dashboard sidebar to explore the features available for that role.
-
-**Demo login:** This is a prototype, so no registered account is required. Use a valid-format email (for example, `student@example.com`) and any password with at least four characters. Select the role you want to explore.
 
 ## Data and Important Notes
 
 - Data is saved in the current browser's Local Storage, so it remains available after refreshing the page in that browser.
 - The prototype uses these Local Storage entries: `unisphereUser`, `unisphereCourses`, `unisphereAnnouncements`, `unisphereTasks`, `unisphereAssignments`, `unisphereQuizzes`, `unisphereSubmissions`, `unisphereQuizResults` and `unisphereTheme`.
 - Clearing browser site data may remove the saved project data. Different browsers or devices do not share this data.
-- The login is for demonstration only. Passwords are not authenticated by a server, and the app does not provide real multi-user access control or cloud synchronization.
 
-## Purpose
 
-UniSphere demonstrates how a role-based campus portal can organize course information, schedules, announcements, student tasks, assignments and quizzes through a simple, responsive web interface.
